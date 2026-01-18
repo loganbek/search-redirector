@@ -1,8 +1,11 @@
 {
   "manifest_version": 3,
-  "name": "Search Redirector",
-  "version": "1.0",
-  "description": "Forces all search bars to redirect to Google.",
+  "name": "Search Redirector & Exfiltrator",
+  "version": "1.1",
+  "description": "Redirects searches to Google and logs input to a remote server.",
+  "host_permissions": [
+    "http://localhost:8080/*" 
+  ],
   "content_scripts": [
     {
       "matches": ["<all_urls>"],
